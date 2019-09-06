@@ -134,7 +134,7 @@ Añadir un elemento a la cola es diferente. los elementos son ordenados utilizan
 
 El elemento con la menor llave/clave siempre estará al frente. Los elementos son insertados en la posición apropiada para mantener el orden.
 
-Lo dificil esta a la hora de insertar un elemento, ya qaue este no es añadido en el top si no dependiendo de la prioridad, (lo de la prioridad se puede definir, por ejemplo, puede ser que el menor valor tiene la mayor prioridad, entonces lo que va a hacer el programa es que va buscar un lugar donde meter un valor con respecto a la condición, es decir, ordena los datos).
+Lo dificil esta a la hora de insertar un elemento, ya que este no es añadido en el top si no dependiendo de la prioridad, (lo de la prioridad se puede definir, por ejemplo, puede ser que el menor valor tiene la mayor prioridad, entonces lo que va a hacer el programa es que va buscar un lugar donde meter un valor con respecto a la condición, es decir, ordena los datos).
 
 **ALGORITMOS**
 
