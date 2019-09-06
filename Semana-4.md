@@ -25,7 +25,7 @@ Uso
 
 Un patrón es algo que a partir de un estudio se determino que es una buena forma de resolver un problema.
 
-El primer catalogo de patrones de diseño fue compilado en 1994 por: ”The Gng Of FOUR”.
+El primer catalogo de patrones de diseño fue compilado en 1994 por: ”The Gang Of FOUR”.
 
 Uno de los principales enfoques de los patrones de diseño es que encapsula el conocimiento sobre cuales clases concretas usa el sistema.
 
