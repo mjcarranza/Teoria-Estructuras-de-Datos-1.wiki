@@ -72,7 +72,7 @@ Int [][] nums = newInt[5][4]
 
 -	Son listas donde todo nodo tiene un sucesor y el “último” elemento es el predecesor del “primero”.
 
-_Ejemplo:_ 	A   >   B   >   C   >   D
+_Ejemplo:_ 	A   >   B   >   C   >   D   >   A
 
 
 -	Para borrar un nodo se hace de la misma manera que en las listas enlazadas normales, al igual que si se quiere insertar u nodo.
