@@ -142,7 +142,7 @@ _¿Qué es un algoritmo?_
 
 Un algoritmo es un finito conjunto de instrucciones precisas para programar una computación or para resolver problemas. es una bien ordenada colección de ambiguas y efectivas operaciones computacionales que cuando son ejecutadas producen un resultado y se detiene en una finita cantidad de tiempo.
 
-_Finitud:_ Sedetremina después de un finito numero de pasos.
+_Finitud:_ Se determina después de un finito numero de pasos.
 
 _Defintness:_ cada paso es precisamente definido. no hay ambiguedad.
 
