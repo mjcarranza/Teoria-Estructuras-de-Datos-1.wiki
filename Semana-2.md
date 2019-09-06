@@ -114,7 +114,7 @@ String Nombre = “Mario”
 
       0    1    2    3    4  ......... Índices
   
-**ESTRUCTURAS CONDICIONALES **
+**ESTRUCTURAS CONDICIONALES**
 
 **IF / ELSE:**
 
