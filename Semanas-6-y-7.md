@@ -144,7 +144,7 @@ Un algoritmo es un finito conjunto de instrucciones precisas para programar una 
 
 _Finitud:_ Se determina después de un finito numero de pasos.
 
-_Defintness:_ cada paso es precisamente definido. no hay ambiguedad.
+_Definitivo:_ cada paso es precisamente definido. no hay ambiguedad.
 
 * Tiene una entrada bien definida.
 * tiene una salida.
@@ -158,11 +158,11 @@ Un método para estimar el consumo de recursos de un algoritmo.
 
 _¿Por qué analizar un algoritmo?_
 
-* Para descubrir las caracteristicas de un algoritmo en lugar de evaluar su sensibilidad en varias aplicaciones.
+* Para comparar las caracteristicas de un algoritmo de modo que se pueda evaluar su sensibilidad en varias aplicaciones.
 * Comparar un algoritmo con otro para la misma aplicación o propósito.
 * Clasificar problemas y algoritmos por dificultad.
-* Para predecir el decempeño, comparar los parámetros(con cuáles parámetros funciona mejor?).
-* Mejorar, entender implementaciones y algoritmos.
+* Para predecir el decempeño, comparar los parámetros (con cuáles parámetros funciona mejor?), afinar parametros.
+* Entender mejor y mejorar las implementaciones y algoritmos.
 
 _Factores que afectan el tiempo de un proceso:_
 
@@ -176,9 +176,73 @@ _Factores que afectan el tiempo de un proceso:_
 
 _Caracteristicas de interés:_
 
--	Tiempo(CPU).
--	Espacio(disk, memory).
--	Internet de banda ancha.
+-	Tiempo(CPU) (cuanto tarda en ejecución).
+-	Espacio(disk, memory) (cunata memoria se utiliza).
+-	Ancho de banda del internet(que tanto esta siendo utilizado el internet).
 -	Espacio en disco.
 -	Dispositivos periféricos.
 -	Cualquier otro recurso en la computadora.
+-       Empírico(benchmark)
+-       Simulacional(datos simulados).
+-       Analitico(modelos matematicos).
+
+_Cual es el mejor enfoque?_
+
+- Clasifica probemas computacionales de acuerdo con su complejidad.
+- Tiempo de complejidad.
+- Espacio de complejidad.
+- clasifica la cantidad de tiempo que le toma al algoritmo ejecutarse.
+- Representa el algoritmo como una de tamaño de la entrada.
+- Se enfoca en operaciones dominantes, las que ejecutan más operaciones primitivas.
+- El tiempo es estimado contando instrucciones elementales.
+- Analiza el rango de crecimiento de una función.
+
+_Que es el tiempo?_
+
+- Reloj de pared o tiempo real.
+- Tiempo del CPU.
+- Número de instrucciones ejecutadas.
+
+_Velocidad del reloj:_
+
+- frecuencia a la que el CPU trabaja.
+- it is measured in hertz or gigahertz************************************************************************
+- Una mayor frecuencia se traduce en un mayor rango del reloj (cantidad de ciclos del reloj por minnuto).
+- Cuantas istrucciones se puede ejecutar por cada ciclo del reloj.
+
+_Rendimiento del CPU:_
+
+- Ciclos poir instruccion
+- Instrucciones por ciclo
+- Instrucciones por segundo
+- Instrucciones elementales vs instrucciones compuestas.
+
+_Instrucciones elementales:_
+
+- Instrucciones que toman el mismo tiempo y este tiempo es independiente del tamaño de la entrada.
+- No nos importa cuantos ciclos de instruccion necesitan ser ejecutados.
+- T es una variable que depende de la arquitectura y el harware, denota el tiempo requerido para ejecutar la intruccion.
+
+_Instrucciones de tiempo costante:_
+
+- Operadores aritmeticos basicos (+, -, ....).
+- Operadores betwise (<<, >>)
+- Operadores logicos (==, !=, and, or).
+- Saltos (devuelve valores, beak).
+
+_Como clacular las complejidades?_
+
+best, worst and average:
+
+- Mejor escenario: uso de recursos al ultimo
+- Peor escenario: uso de recursos at most.
+- Average scenary:
+
+_Notación big-O:_
+
+- El trabajo puede ser calculado como na funcion del tamaño de la entrada de un algoritmo.
+- Es posible expresar una aproximacion de la funcion utilizando una notacion matematica llamada _order of magnitude o Big-O_.
+
+Nota: A mayor cantidad de instruciiones, menor crecimiento en el tiempo.
+
+**enviar link de protafolio al usuario de github "antgonto"**
