@@ -35,11 +35,11 @@ Parra acceder a la información se hace con índice numérico n donde el rango v
 
 Para declarar un vector o una matriz se especifica el tipo de información, el número de posiciones o los valores que almacenará.
 
-**Declaración de un vector: **
+**Declaración de un vector:**
 
 int [] edades = new int[5]; o int [] edades = {20, 19, 21, 26, 28};
 
-**Declaración de una matriz: **
+**Declaración de una matriz:**
 
 int [][] edades = new int[2][5]; o int [][] edades = {{20, 19, 21, 26, 28}, {27, 31, 14, 42, 39}};
 
