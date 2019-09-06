@@ -1,6 +1,6 @@
 **PATRONES DE DISEÑO**
 
-**SSINGLETON:**
+**SINGLETON:**
 
 **PROPÓSITO:**
 
