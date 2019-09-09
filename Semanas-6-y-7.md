@@ -205,8 +205,8 @@ _Que es el tiempo?_
 
 _Velocidad del reloj:_
 
-- frecuencia a la que el CPU trabaja.
-- it is measured in hertz or gigahertz************************************************************************
+- Frecuencia a la que el CPU trabaja.
+- Es mesurado en hertz o gigahertz************************************************************************
 - Una mayor frecuencia se traduce en un mayor rango del reloj (cantidad de ciclos del reloj por minnuto).
 - Cuantas istrucciones se puede ejecutar por cada ciclo del reloj.
 
@@ -232,17 +232,15 @@ _Instrucciones de tiempo costante:_
 
 _Como clacular las complejidades?_
 
-best, worst and average:
+_mejor, peor y promedio:
 
-- Mejor escenario: uso de recursos al ultimo
-- Peor escenario: uso de recursos at most.
-- Average scenary:
+- Mejor escenario: uso de recursos al minimo
+- Peor escenario: uso de recursos al maximo.
+- Escenario promedio: uso de recursos moderado.
 
 _Notación big-O:_
 
 - El trabajo puede ser calculado como na funcion del tamaño de la entrada de un algoritmo.
 - Es posible expresar una aproximacion de la funcion utilizando una notacion matematica llamada _order of magnitude o Big-O_.
 
-Nota: A mayor cantidad de instruciiones, menor crecimiento en el tiempo.
-
-**enviar link de protafolio al usuario de github "antgonto"**
+Nota: A mayor cantidad de instruciones, menor crecimiento en el tiempo.
