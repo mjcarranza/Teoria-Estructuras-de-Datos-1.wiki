@@ -111,10 +111,10 @@ Al sacar un elemento se saca el primer elemento insertado, no el ultimo.
 Una forma es evitar mover el array completo después de la instrucción de dequeue.
 
 Posición:
-3	2	1	0
+3  /  2  /  1  /  0
 
 Elemento:
-15	29	48	54
+15  /  29  /  48  /  54
 
 Front = 3
 
