@@ -41,3 +41,10 @@ _Solución:_
 Este algoritmo, al igual que los anteriores, ordena una lista de elementos pero su diferencia es que va comparando hasta encontrar un valor menor, al encontrarlo, lo lleva al inicio(si hay un valor en el inicio de la lista que es menor al valor que esta comparando, entonces queda ahí, es decir, hace el intercambio si el vaolr comparado de la posicion izquierda es mayor al de la derecha), una vez ahí, se devuelde al punto donde encontró el valor que llevó al inicio y sigue sucesivamente hasta llegar al final. Este algoritmo es más eficiente hablando en tiempos de ejecución que los algoritmos anteriores, ya que reduce en gran tamaño la cantidad de comparaciones de los valores.
 
 Revisar el código en repositorio del profe.
+
+**Shell sort**
+
+- Está basado en el insertion sort, pero añade una nueva caracteristica que dramaticalmete mejora el rendimiento.
+- Es bueno implementarlo en arrays de tamaño medio.
+
+Este algiritmo divide en 2 la lista de elementos y compara el primer elemento con el elemento (n/2)+1, luego de la comparación pasa a comparar el segundo elemento con el de (n/2)+2, cuando llega al final de la lista, inicia al principio de esta haciendo comparaciones como si se tratara de un insertion sort. 
