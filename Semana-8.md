@@ -1,5 +1,7 @@
 **Algoritmos de ordenación**
 *******************************
+Mantener una lista de elementos en es importante para facilitar las búsquedas. Hay muchos algoritmos para ordenar listas. El objetivo principal es obtener mejores y más eficientes ordenamientos.
+
 como describir la eficiencia al comparar algoritmos de ordenacion?
 * Escojer la operacion central para ordenar algoritmos: la operacion que compara 2 valores. 
 * relate la efecicencia de cada algoritmo del numero de elementos en la lista (N) como una medida.
