@@ -4,7 +4,7 @@ Mantener una lista de elementos en es importante para facilitar las búsquedas. 
 
 como describir la eficiencia al comparar algoritmos de ordenacion?
 * Escojer la operacion central para ordenar algoritmos: la operacion que compara 2 valores. 
-* relate la efecicencia de cada algoritmo del numero de elementos en la lista (N) como una medida.
+* Relaciona la efecicencia de cada algoritmo del numero de elementos en la lista (N) como una medida.
 
 **Ordenación por selección**
 - es como ordenar una lista de numeros utilizando prioridad.(se selecciona el de valor mas bajo)
@@ -30,7 +30,7 @@ _Consideración de espacio:_
 
 **Bubble sort**
 
-Este algoritmo lo que hace es ordenar una lista de elementos llevando los elementos de mayor valor al final comparando cada uno de la lista y así sucesivamente, hasta que en el inicio de la lista quede el elmento de menor valor, al llegar al final de la lista, inicia uevamente en la posicion cero y hace el mismo procedimiento. El algoritmo se repite n(n-1) veces.
+0Este algoritmo lo que hace es ordenar una lista de elementos llevando los elementos de mayor valor al final comparando cada uno de la lista y así sucesivamente, hasta que en el inicio de la lista quede el elmento de menor valor, al llegar al final de la lista, inicia uevamente en la posicion cero y hace el mismo procedimiento. El algoritmo se repite n(n-1) veces.
 
 _Ejemplo:_
 ordenar un grupo de niños por tamaño ascendente.
