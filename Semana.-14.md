@@ -25,3 +25,30 @@ _Para insertar un nodo:_
 
 **Splay tree**
 
+Es una eficiente implementacion de un árbol de busqueda binaria que toma provecho de la localidad. Es un árbol especial que toma enfoque en reducir el tiempo de acceso.
+
+Cuando un nodo es muy utilizado este se va moviendo hacia arriba, de manera que como es un nodo frecuente, sea más fácil encontrarlo. No hay altura en este algoritmo.
+
+Agunos tipos de rotaciones:
+- Zig o simple rotación.
+- Zag-Zig (Derecha-Izquierda).
+- Zig-Zag (Izquierda-Derecha).
+- Zig-Zig (Izquierda-Izquierda)
+- Zag-Zag (Derecha-Derecha).
+
+// Ejemplos: https://www.cs.cornell.edu/courses/cs3110/2013sp/recitations/rec08-splay/rec08.html
+
+_Opreaciones:_
+
+- insertion: Cuando in item es insertado, es formado un splay. Los elementos insertados pasan a ser la raíz del árbol.
+- Find: El último nodo accesado durante la búsqueda se le hace un splay. Si la búsqueda es satisfactoria, se le hace un splay al nodo encontrado, si no es satisfactoria, los nodos menos buscados terminan siendo las hojas del árbol.
+- La ventaja del árbol es ue las búsquedas son más rápidas.
+
+**Árbol HEAP**
+
+- Se trata de un árbol binario que puede implementar una cola de prioridad.
+
+_¿que es un heap?
+- No tiene un orden como lo tiene una pila normal.
+- Es muy rápido para buscar si lo comparamos con una cola.
+- Toda llave del nodo es más grndo que la clase de sus hijos(en valor).
