@@ -52,3 +52,7 @@ _¿que es un heap?
 - No tiene un orden como lo tiene una pila normal.
 - Es muy rápido para buscar si lo comparamos con una cola.
 - Toda llave del nodo es más grndo que la clase de sus hijos(en valor).
+
+_Implementación:_
+el hijo izquierdo de un nodo es (key*2)+1.
+el hio derecho de un nodo es (key*2)+2.
