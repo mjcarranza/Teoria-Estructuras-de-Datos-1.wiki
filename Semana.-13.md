@@ -47,9 +47,9 @@ _Algunos ejemplos:_
 
 Cuando se usan muchos ciclos anidados.
 
-
-**Hierarchical Data Structures**
 ********************************************
+**Hierarchical Data Structures**
+
 **Árboles**
 
 _Que es un árbol?_
