@@ -56,6 +56,10 @@ Implementa un arreglo de objetos. Una instancia de la clase vector puede almacen
 ****************************************************
 **LISTAS ENLAZADAS**
 
+Consiste en una secuencia de nodos, en los que se guardan campos de datos arbitrarios y una o dos referencias, enlaces o punteros al nodo anterior o posterior. El principal beneficio de las listas enlazadas respecto a los vectores convencionales es que el orden de los elementos enlazados puede ser diferente al orden de almacenamiento en la memoria o el disco, permitiendo que el orden de recorrido de la lista sea diferente al de almacenamiento.
+
+**
+************************************
 **FUNCIÓN THIS**
 
 La función “this” en java es como la función “self” en Python, tienen la misma función.
