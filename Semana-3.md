@@ -25,7 +25,7 @@ Por si no se cumple ninguno de los casos se debe escribir la palabra “default�
 La función “switch” acepta los siguientes tipos de datos:
 -	Integer
 -	Strings 
-
+********************************************
 **ARRAY – ARREGLOS**
 
 Grupo de variables relacionadas que comparten el mismo tipo y nombre. Es posible almacenar cualquier tipo de dato java siempre que todos sean del mismo tipo.
@@ -53,7 +53,7 @@ Implementa un arreglo de objetos. Una instancia de la clase vector puede almacen
 -	Determinar el tamaño 
 -	Remover elementos
 -	Acceso a los elementos
-
+****************************************************
 **LISTAS ENLAZADAS**
 
 **FUNCIÓN THIS**
@@ -75,7 +75,7 @@ abstract void draw();
 * Herencia de una clase abstracta:  
 public class OvalShape extends Shape { … }
 
-
+**************************************
 **INTERFASES**
 
 * Especifican solo métodos abstractos.
