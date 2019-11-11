@@ -22,7 +22,7 @@ _¿Qué operaciones deben ir en el ADT?_
 
 -	Es una decisión de diseño del programador.
 -	Hay que ser cuidadoso de no exponer los detalles de implementación.
-
+************************************
 **ARRAYS**
 
 -	Son objetos para un grado muy limitado.
@@ -47,13 +47,13 @@ _LIMITACIONES DE LO ARRAYS:_
 
 -	Cuesta mucho cambiar su tamaño, por ejemplo, se debe crear un nuevo array, copiando todo lo del array anterior hacia el nuevo con el nuevo tamaño.
 -	Lo datos en el array están todos juntos.
-
+*************************************
 **MATRICES**
 
 Una matriz puede ser imaginada como un array de dos dimensiones o un array de arrays. Ejemplo: 
 
 Int [][] nums = newInt[5][4]
-
+*********************************
 **LINKED LIST (listas enlazadas)**
 
 -	Cada elemeto de la estructura  es un nodo.
@@ -61,14 +61,14 @@ Int [][] nums = newInt[5][4]
 -	Un nodo contiene un campo de datos que hace referencia a otro nodo.
 -	El ultimo nodo apunta a “null”.
 -	Para incrementar el desempeño, especialmente cuando se inserta un nodo al final se puede añadir una referencia al último nodo (lista con dos finales).
-
+**********************************
 **LISTAS DOBLEMENTE ENLAZADAS:**
 
 -	 Su ventaja es que nos podemos devolver al nodo anterior.
 -	Cada nodo tiene dos referencias, la primera al nodo siguiente y la segunda al nodo anterior.
 -	Es un poco más compleja al tener nodos en las dos direcciones.
-
-**LISTAS CIRCULARES**
+****************************
+**LISTAS ENLAZADAS CIRCULARES**
 
 -	Son listas donde todo nodo tiene un sucesor y el “último” elemento es el predecesor del “primero”.
 
@@ -81,7 +81,7 @@ _¿Cuándo usarlos?_
 
 -	Son útiles para aplicaciones que necesitan acceso a ambos finales.
 -	El nodo “cabeza” es el nodo que se va insertando.
-
+***************************
 **STACKS / PILAS**
 
 -	Permiten acceso a solo un ítem, el cual, es el último ítem insertado.
@@ -93,7 +93,7 @@ _¿Cuándo usarlos?_
 1. Pop (borra el elemento que esta en la parte de arriba, lo lee y lo elimina).
 2. Push(añade un elemento a la pila).
 3. Peek(obtiene el elemento que está arriba de la pila sin eliminarlo).
-
+**********************************
 **COLAS/QUEUES**
 
 Es similar a las pilas e implementa FIFO.
@@ -121,7 +121,7 @@ Front = 3
 Rear = 0
 
 _Código del profe:_ https://github.com/antgonto/datastructures 
-
+************************************
 **COLA DE PRIORIDAD**
 
 * Es una estructura de datos mas especializada que una cola o pila.
@@ -135,7 +135,7 @@ Añadir un elemento a la cola es diferente. los elementos son ordenados utilizan
 El elemento con la menor llave/clave siempre estará al frente. Los elementos son insertados en la posición apropiada para mantener el orden.
 
 Lo dificil esta a la hora de insertar un elemento, ya que este no es añadido en el top si no dependiendo de la prioridad, (lo de la prioridad se puede definir, por ejemplo, puede ser que el menor valor tiene la mayor prioridad, entonces lo que va a hacer el programa es que va buscar un lugar donde meter un valor con respecto a la condición, es decir, ordena los datos).
-
+***************************************
 **ALGORITMOS**
 
 _¿Qué es un algoritmo?_
