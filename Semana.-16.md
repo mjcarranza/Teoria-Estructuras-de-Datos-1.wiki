@@ -56,7 +56,7 @@ _Preorder:_ Conforme va recorriendo la estructura, se van leyendo los datos. Ini
 _Inorder:_ Va hasta el fondo de la estructura y comienza leyendo el valor del hijo izquierdo, luego su padre y luego el hijo derecho. Inicia en la raíz y va de izquierda a derecha.
 
 _Postorder:_ Va hasta el fondo de la estructura y comienza leyendo el valor del hijo izquierdo, luego el del hijo derecho y luego su padre. Inicia en la raíz y va de izquierda a derecha.
-
+*******************************************
 **Grafos**
 
 - Son estructuras de datos que tienen un ancho rango de aplicaciones.
