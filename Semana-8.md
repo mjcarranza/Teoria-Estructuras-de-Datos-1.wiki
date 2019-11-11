@@ -1,5 +1,5 @@
 **Algoritmos de ordenación**
-*******************************
+
 Mantener una lista de elementos en es importante para facilitar las búsquedas. Hay muchos algoritmos para ordenar listas. El objetivo principal es obtener mejores y más eficientes ordenamientos.
 
 como describir la eficiencia al comparar algoritmos de ordenacion?
