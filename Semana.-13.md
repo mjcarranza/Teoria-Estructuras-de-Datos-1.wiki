@@ -11,15 +11,16 @@ determinar si un numero binario es par o impar
 retrieving element i from an array
 retrieving a value from a hash table (dictionary) con una llave
 
-tiempo logaritmico
+**tiempo logaritmico**
 
-el tiempo logaritmico crece como n crece
+El tiempo logaritmico crece como n crece
 algunos ejemplos comunes de tiempo logaritmico:
 - Busqueda binaria
 -  insertar o borrar elemento en un heap
 
-tiempo lineal
-el ciclo se ejecuta n veces 
+**tiempo lineal**
+
+El ciclo se ejecuta n veces 
 - asume que el statement inside the loop es O (1)
 el tiempo total de ciclo es n*O(1)
 ejemplo: encontrar in item en una coleccion desordenada o un arbol no balanceado
