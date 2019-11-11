@@ -26,7 +26,3 @@ Lo que hace es ir comparando de manera que el mayor valor quede en la posición 
 - Los nodos que no tienen hijos son hojas.
 - Los nodos con el mismo padre se llaman hermanos.
 - Para acceder a los hijos de un nodo hay que recorrer la lista de hijos de un padre, la cual se recorre de izquierda a derecha, se puede usar una linked list, circular, doblemente enlazada, etc, aunque dependiendo de la ocasión puede ser menos o más eficiente la búsqueda.
-
-**B-trees**
-
-- Permite gestionar grandes cantidades de datos.
