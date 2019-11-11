@@ -25,6 +25,8 @@ Para programar en java primero se debe crear una clase a la que se le debe asign
 `
 
 El código fuente de los programas son almacenados en ficheros de extensión .java
+***************************
+**OPERADORES**
 
 **OPERADORES ARITMETICOS**
 
@@ -93,7 +95,7 @@ El código fuente de los programas son almacenados en ficheros de extensión .ja
 * Condicional ..................................... ?;
 * Asignación ...................................... =, +=, -=, *=, /=, %=,  ^=, &=, |=,  <<=, >>=, >>>= 
 
-
+***************************
 **TIPOS DE DATOS**
 
 -	Byte
@@ -113,7 +115,7 @@ String Nombre = “Mario”
     [“M”, ”a”, ”r” ,”i” ,”o”]
 
       0    1    2    3    4  ......... Índices
-  
+****************************
 **ESTRUCTURAS CONDICIONALES**
 
 **IF / ELSE:**
