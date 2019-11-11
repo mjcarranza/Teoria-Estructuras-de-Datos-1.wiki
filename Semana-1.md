@@ -18,7 +18,7 @@ Se puede ver como un típico ejemplo o patrón de algo (un modelo).
 -	Es un molde, define como va a lucir la estructura, pero en los moldes se pueden crear diferentes objetos o incluso objetos del mismo tipo, pero con diferentes colores y composiciones. La clase se crea, define el comportamiento de los objetos, pero lo que se usa son los métodos en ella.
 -	Los atributos pueden ser: imaginemos que tenemos una clase llamada “carro”, y sus atributos son, por ejemplo, frenos, luces, velocidad, color, etc.
 -	Los métodos son operaciones que actúan sobre los datos, los procesan y devuelven resultados. La forma de interactuar con el objeto es a través de sus métodos.
-
+*************************
 **HERENCIA:**
 
 **¿Qué es?**
@@ -32,13 +32,13 @@ Para heredar en java se usa el método “extends” y luego el nombre de la cla
 
 Después de definir la clase se crean las instancias lo cual es crear un objeto usando el molde o la clase definida. no todas las instancias son la misma.
 Una instancia es como un tipo de objeto, por ejemplo, pedro es una instancia de la clase persona. Los métodos son ejecutados en una instancia específica.
-
+**********************
 **Polimorfismo**
 
 Está muy relacionado con herencia, permite enlazar diferentes objetos como si fueran el mismo. una clase puede modificar lo heredado de la clase padre, y eso es llamado “overriding” / sobre escritura.
 
 Por ejemplo, la clase “Ave” tiene el método “poner huevo”, todas las subclases heredarán el mismo método con el mismo código, pero la forma en la que un pingüino pone un huevo es diferente a como lo hace una gallina. De este modo la clase “pingüino” y la clase “gallina” pueden cambiar el método “poner huevo”, de manera que se ajuste al animal.
-
+****************************
 **Modularidad**
 
 En programación es la propiedad que permite subdividir una aplicación en partes más pequeñas (llamadas módulos), cada una de las cuales debe ser tan independiente como sea posible de la aplicación en sí y de las restantes partes. 
