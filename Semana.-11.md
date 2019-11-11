@@ -1,7 +1,3 @@
-Seguimiento del quick sort...
-
-El algoritmo de quick sort, lo que hace es partir la lista a la mitad creando un pivote que va a servir como referencia para compararlo con los valores de "i" y "j", comparando primero un valor de "i" y luego uno de "j", hasta comparar todo los valores y se vuelve a crear otro pivote . La condicion para que se de el intercambio, es que el vlor de la posición "i" sea mayor a pivite, y el valor de la posición "j" sea menor que pivote.
-
 **Radix sort:**
 
 * Usa una aproximación diferente a los demás algoritmos
